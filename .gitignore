@@ -11,3 +11,7 @@ node_modules/
 
 # Build outputs
 dist/
+
+# JetBrains IDEs
+.idea/
+*.iml
