@@ -1,0 +1,27 @@
+{
+  "name": "wtfdeadline",
+  "version": "1.0.0",
+  "description": "A centralized academic productivity platform for managing deadlines, assignments, study resources, academic events, and competitive marks leaderboards — built by students, for students.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SyntaxSoul/wtfdeadline.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/SyntaxSoul/wtfdeadline/issues"
+  },
+  "homepage": "https://github.com/SyntaxSoul/wtfdeadline#readme",
+  "devDependencies": {
+    "prettier": "3.10.3"
+  },
+  "private": true
+}
